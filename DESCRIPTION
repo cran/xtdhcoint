@@ -1,8 +1,8 @@
 Package: xtdhcoint
 Type: Package
 Title: Durbin-Hausman Panel Cointegration Tests
-Version: 1.0.3
-Date: 2026-09-30
+Version: 1.0.5
+Date: 2026-10-30
 Authors@R: c(
     person("Muhammad", "Alkhalaf", 
            email = "muhammedalkhalaf@gmail.com",
@@ -27,10 +27,10 @@ Imports: stats
 Suggests: testthat (>= 3.0.0), knitr, rmarkdown
 RoxygenNote: 7.3.3
 NeedsCompilation: no
-Packaged: 2026-09-30 15:14:32 UTC; root
+Packaged: 2026-10-31 05:39:39 UTC; root
 Author: Muhammad Alkhalaf [aut, cre, cph] (ORCID:
     <https://orcid.org/0009-0002-2677-9246>),
   Joakim Westerlund [ctb] (Original GAUSS code author)
 Maintainer: Muhammad Alkhalaf <muhammedalkhalaf@gmail.com>
 Repository: CRAN
-Date/Publication: 2026-10-01 08:40:02 UTC
+Date/Publication: 2026-10-31 06:50:02 UTC
